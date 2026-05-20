@@ -1,0 +1,37 @@
+@StrategyPattern.Notifications.Api_HostAddress = http://localhost:5056
+
+POST {{StrategyPattern.Notifications.Api_HostAddress}}/api/notifications
+Content-Type: application/json
+Accept: application/json
+
+{
+  "channel": 1,
+  "recipient": "gerson@example.com",
+  "message": "Hola desde Email"
+}
+
+###
+
+POST {{StrategyPattern.Notifications.Api_HostAddress}}/api/notifications
+Content-Type: application/json
+Accept: application/json
+
+{
+  "channel": 2,
+  "recipient": "999888777",
+  "message": "Hola desde SMS"
+}
+
+###
+
+POST {{StrategyPattern.Notifications.Api_HostAddress}}/api/notifications
+Content-Type: application/json
+Accept: application/json
+
+{
+  "channel": 3,
+  "recipient": "999888777",
+  "message": "Hola desde WhatsApp"
+}
+
+###
